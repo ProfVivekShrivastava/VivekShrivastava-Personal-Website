@@ -8,6 +8,16 @@ const Projects = () => {
 
   const administrativeRoles = [
     {
+    institution: 'IEEE Delhi Section, Region 10, India Council',
+    period: '',
+    role: 'Vice Chair'
+},
+{
+    institution: 'NIT Uttarakhand',
+    period: '2 Apr 2024 - Till date',
+    role: 'Dean (Planning & Development)'
+},
+    {
       institution: 'NIT Uttarakhand',
       period: 'Jan 2024 - Till date',
       role: 'Dean (International Relations, Alumni Affairs & Ranking)'
