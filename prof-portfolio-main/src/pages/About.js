@@ -24,8 +24,6 @@ const About = () => {
       'Semiconductor and Memory Product Development'
     ],
     administrativeRoles: [
-      'Dean (Planning & Development), NIT Uttarakhand',
-      'Dean (International Relations, Alumni Affairs & Ranking), NIT Uttarakhand',
       'Registrar, National Institute of Technology Delhi',
       'Dean (Research and Consultancy), NIT Delhi',
       'Dean (Student Welfare), NIT Delhi',
